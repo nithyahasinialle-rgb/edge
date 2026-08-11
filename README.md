@@ -4,7 +4,7 @@ ASET (Adaptive Systems Edge Technology) is a high-performance, real-time distrib
 
 ---
 
-## 🏛 System Architecture & Topology
+##  System Architecture & Topology
 
 The system consists of a multi-stream web/CLI client, a central Go-based ASET Scheduler, a Python Deep Q-Network (DQN) RL decision sidecar, and heterogeneous Jetson compute nodes running pipelined TensorRT YOLO engines.
 
@@ -38,7 +38,7 @@ The system consists of a multi-stream web/CLI client, a central Go-based ASET Sc
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 1. **Decoupled Asynchronous DQN Scheduler:** Zero-latency (`0.01 ms`) scheduling decision thread decoupled from sidecar HTTP polling via background goroutines.
 2. **Pipelined Decoding & CUDA Execution:** ARM CPU decodes Frame $N+1$ via OpenCV in parallel with GPU CUDA TensorRT execution on Frame $N$, dropping GPU-visible latency to `~15 ms`.
@@ -52,7 +52,7 @@ The system consists of a multi-stream web/CLI client, a central Go-based ASET Sc
 
 ---
 
-## 🛠 Prerequisites & Environment Setup
+##  Prerequisites & Environment Setup
 
 - **Go:** 1.21+
 - **Python:** 3.10+ with PyTorch, CUDA, TensorRT, OpenCV (`cv2`), `ultralytics`
@@ -61,7 +61,7 @@ The system consists of a multi-stream web/CLI client, a central Go-based ASET Sc
 
 ---
 
-## 💻 Step-by-Step Execution Commands
+##  Step-by-Step Execution Commands
 
 ### Step 1: Start the DQN RL Sidecar Service
 On Node 1, launch the PyTorch DQN decision sidecar:
@@ -131,7 +131,7 @@ go run ./cmd/benchmark -config benchmark_config.json -fps 4.3 -duration 120 -dat
 
 ---
 
-## 📊 Analytics & Plot Generation
+##  Analytics & Plot Generation
 
 Generate telemetry dashboards and stage overhead breakdown bar charts from `scheduler_metrics.csv`:
 
@@ -150,7 +150,7 @@ Generated plot artifacts:
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 .
